@@ -663,7 +663,7 @@ flowchart TD
   C --> |No| F[Error: E112 Deserialization error]
   C --> |Yes| D{Known scheme system?}
   D --> |No| G[Error: E110 Unknown/unsupported system]
-  D --> |Yes| I{system == "tinted8"?}
+  D --> |Yes| I{"system == #quot;tinted8#quot;?"}
   I --> |No| J[Error: E001 Invalid system]
   I --> |Yes| L{variant is dark or light?}
   L --> |No| M[Error: E113 Invalid variant]
